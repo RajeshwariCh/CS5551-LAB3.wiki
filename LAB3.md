@@ -27,8 +27,8 @@ ________________________________________________________________________________
 
 This is the **Clarifai** node module we have used to predict the probability of the objects in the image. We can specify any url in the input box. After clicking on Predict Image it **inserts** all the objects and their probabilities in mongodb.
 ![](https://github.com/RajeshwariCh/CS5551-LAB3/blob/master/predict.PNG)
-
-# CRUD Operations:
+__________________________________________________________________________________________________________________________
+# Step-3: CRUD Operations:
 
 User can specify any object name from the predicted objects to **retrieve** data from mongodb
 User can click on delete button to **delete** any object from mongodb
@@ -64,8 +64,13 @@ ________________________________________________________________________________
 Mongodb that stores User details and Predicted Objects.
 ![](https://github.com/RajeshwariCh/CS5551-LAB3/blob/master/mlab.PNG)
 __________________________________________________________________________________________________________________________
-# Heroku Link:
+# Step-4:
+**Heroku Link:**
+
 https://gentle-bayou-58310.herokuapp.com/
+_________________________________________________________________________________________________________________________
+# Video Link:
+
 _________________________________________________________________________________________________________________________
 # Contribution
 *  **Sirisha Rella**: Node Module(Clarifai), MongoDB CRUD Operations, Wiki
