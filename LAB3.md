@@ -68,7 +68,7 @@ ________________________________________________________________________________
 https://gentle-bayou-58310.herokuapp.com/
 _________________________________________________________________________________________________________________________
 # Contribution
-*  **Sirisha Rella **: Node Module(Clarifai), MongoDB CRUD Operations, Wiki
+*  **Sirisha Rella**: Node Module(Clarifai), MongoDB CRUD Operations, Wiki
 *  **Rajeshwari Cholleti:** Login-Register using MongoDB, Heroku, Wiki
 __________________________________________________________________________________________________________________________
 # References:
